@@ -1,0 +1,15 @@
+pipeline {
+   agent any
+   stages {
+      stage('checkout'){
+      steps{
+        git'https://github.com/Pranathi548/hello-python.git'
+   }
+   }
+       stage('Deploy'){
+       steps{
+        bat',/deploy.sh'
+      }
+    }
+  }
+ }               
